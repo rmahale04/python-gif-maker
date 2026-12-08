@@ -14,3 +14,6 @@ for file in files:
     images.append(np.array(img))
 
 iio.imwrite('dog_meme.gif', images, duration=500, loop=0)
+# 'dog_meme.gif' --> new gif file name
+# duration=500 --> how long (in milliseconds) each image should show in gif
+# loop=0 --> how many times gif should repeat...here we have kept '0', means loop forever
